@@ -1,18 +1,18 @@
 {
+  "family": "loan_app_task",
   "requiresCompatibilities": [
-    "FARGATE"
+    "EC2"
   ],
-  "family": "",
+  "networkMode": "awsvpc",
+  "cpu": "1024",
+  "memory": "3072",
   "containerDefinitions": [
     {
-      "name": "",
-      "image": "",
+      "name": "loan_app_container",
+      "image": "852981121736.dkr.ecr.us-west-2.amazonaws.com/flask_loan_app:latest",
       "essential": true
     }
   ],
   "volumes": [],
-  "networkMode": "awsvpc",
-  "memory": "3 GB",
-  "cpu": "1 vCPU",
   "executionRoleArn": "arn:aws:iam::852981121736:role/ecsTaskExecutionRole"
 }
